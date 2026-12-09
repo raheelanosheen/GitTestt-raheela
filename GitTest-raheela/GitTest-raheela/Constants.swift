@@ -8,7 +8,7 @@
 struct Constants {
     
     static let appName = "GitTest"
-    static let developer = "raheela nosheen"
+    static let developer = "Main Team and raheela nosheen"
     static let version = "1.0"
     static let theme = "Light"
     static let language = "English"
